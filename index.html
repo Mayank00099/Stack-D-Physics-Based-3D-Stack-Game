@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Tower Stack game with Three.js and Cannon.js</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+  <!-- partial:index.partial.html -->
+  <div id="instructions">
+    <div class="content">
+      <p><h2>Tap to Start</h2></p>
+    </div>
+  </div>
+  <div id="results">
+    <div class="content">
+      <p>
+      <h1>GAME OVER</h1>
+      </p>
+      <p>
+      <h2>Your Score : <div id="resultscore">0</div>
+      </h2>
+      </p>
+      <p>To reset the game press R</p>
+    </div>
+  </div>
+  <div id="score">0</div>
+
+  <!-- partial -->
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r124/three.min.js' type="module"></script>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/cannon.js/0.6.2/cannon.min.js' type="module"></script>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js' type="module"></script>
+  <script src="./script.js" type="module"></script>
+
+</body>
+
+</html>
